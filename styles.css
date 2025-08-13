@@ -1,0 +1,218 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #0c1825;
+  background: #EDF0F8;
+  padding-left: 30px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar-left .logo {
+  height: 32px;
+}
+
+.navbar-center {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  padding-top: 10px;
+}
+
+.navbar-center li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.navbar-center a {
+  text-decoration: none;
+  color:  #000000B3;
+  font-weight: 500;
+}
+
+.navbar-right {
+  display: flex;
+  gap: 15px;
+}
+
+.signin-btn {
+  background: transparent;
+  color: #0c1825;
+  border: 1.5px solid #0c1825;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 16px 16px; 
+  cursor: pointer;
+}
+
+
+.create-account-btn {
+  background: #0c1825;
+  color: #fff;
+  border: none;
+  padding: 16px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px;
+  gap: 40px;
+}
+
+.hero-content {
+  max-width: 500px;
+  padding-top: 140px;
+}
+
+.report-btn {
+  background: #008BFF;
+  border: none;
+  border-radius: 30px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.report-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+.report-content span{
+  color: #fff;
+  font-size: 16px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin: 20px 0;
+  line-height:1.6;
+}
+.description {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.store-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.store-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #0c1825;
+  color: #fff;
+  padding: 18px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.hero-image {
+  position: relative;
+}
+
+.hero-image img {
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* Card Styles */
+.card {
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px 18px;
+  width: 240px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.card-amount {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.card-amount .locked {
+  font-size: 12px;
+  font-weight: 400;
+  color: #6b7280;
+  margin-left: 6px;
+}
+
+.card-amount .goal {
+  font-size: 12px;
+  font-weight: 400;
+  color: #6b7280;
+  margin-left: 4px;
+}
+
+.card-rate {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.card-icon img {
+  width: 32px;
+  height: 32px;
+}
+
+
+
+.safelock { top: 40px; left: -100px; }
+.flex-naira { top: 160px; left: -140px; }
+.piggyvest { top: 300px; left: -160px; }
+.target-savings { bottom: 330px; right: -100px; }
+.investify { bottom: 120px; right: -140px; }
+.house-money { bottom: 20px; right: -80px; }
+
+
